@@ -41,3 +41,5 @@ Les fonctionnalités suivantes ont été prévues lors de la conception de l'app
 > Le superadministrateur peut ajouter et supprimer des administrateurs.
 
 > Lorsque un chien est affecté a une famille, celle-ci est notifiée (email + notification via l'appli)
+
+> Une affectation nouvellement créée n'est pas confirmée. Un éducateur peut confirmer une affectation, ce qui notifie la famille et affiche cette affectation sur son planning.
