@@ -32,3 +32,11 @@ Créer la base et jouer les migrations :
 symfony console d:d:c
 symfony console d:m:m
 ```
+
+## Lancement
+
+Avant de pouvoir utiliser l'application, il faut créer des utilisateurs. Pour le moment, l'application ne permet pas leur création, il faut donc les ajouter manuellement dans la base de données.
+
+Utiliser la commande `symfony console security:hash-password` pour créer un mot de passe.
+
+Lors de l'ajout d'utilisateurs à la base de données, pour chaque utilisateur, dans le champ `type`, renseigner `utilisateur` ou `famille`. Lors de l'ajout d'une famille, créer une entrée dans la table `famille` avec le même `id` que l'utilisateur correspondant (une famille est aussi un utilisateur).
