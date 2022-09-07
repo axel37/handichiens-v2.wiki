@@ -23,3 +23,21 @@ Il peut affecter un chien à une famille sur une période qu'il choisit, à cond
 `Screenshot formulaire affectation`
 
 L'éducateur peut aussi voir, ajouter et modifier les chiens.
+
+## Fonctionnalités futures
+
+Les fonctionnalités suivantes ont été prévues lors de la conception de l'application, mais n'ont pas été implémentées :
+
+> Un calendrier est présenté aux familles pour visualiser leurs disponibilités et affectations.
+
+> Un tableau représentant le planning des disponibilités / affectations de toutes les familles est présenté aux éducateurs. Il est voué à être imprimé.
+
+> Une famille peut supprimer une disponibilité si aucun chien n'y a été affecté. Sinon, elle peut demander l'annulation desdites affectations. Un message est envoyé aux éducateurs.
+
+> La plupart des ressources peuvent être supprimées.
+
+> Un administrateur peut ajouter et supprimer des éducateurs.
+
+> Le superadministrateur peut ajouter et supprimer des administrateurs.
+
+> Lorsque un chien est affecté a une famille, celle-ci est notifiée (email + notification via l'appli)
