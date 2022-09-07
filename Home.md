@@ -1,6 +1,6 @@
 Handi'chiens V2 - Documentation
 
-`TODO : Utilisation et Développement`
+`TODO : Lien dans le readme`
 
 * [[Installation|Installation]]
 * [[Utilisation|Utilisation]]
