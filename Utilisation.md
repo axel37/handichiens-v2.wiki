@@ -1,5 +1,3 @@
-`TODO : Utilisation de l'application dans les grandes lignes`
-
 ## Scénarios
 
 Les deux profils d'utilisateurs pour cette application sont les **familles relais** et les **éducateurs**.
